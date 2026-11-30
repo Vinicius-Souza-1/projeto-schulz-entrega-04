@@ -1,0 +1,5 @@
+digraph G { rankdir=TB; graph [bgcolor="white",pad="0.2"]; node [shape=box,style="rounded,filled",fillcolor="#e8f1fa",fontname="DejaVu Sans",fontsize=12]; edge [fontname="DejaVu Sans",fontsize=10]; a[label="Interface: selecionar Excel"]; b[label="Leitura OOXML e saneamento"]; c[label="Dados válidos?",shape=diamond]; d[label="Mensagem e correção
+sem gravação parcial",fillcolor="#fff0dd"]; e[label="Objetos AV03/AV04
+média, erro e tolerâncias"]; f[label="Transação SQLite
+técnico, equipamento e medições"]; g[label="Consulta por ID com JOIN"]; h[label="Resultado APROVADO / REPROVADO
+PDF e avisos de origem"]; a->b->c; c->d[label="Não"]; d->a; c->e[label="Sim"]; e->f->g->h; }

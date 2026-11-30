@@ -1,0 +1,3 @@
+COMO USAR
+Extraia o pacote completo e abra ABRIR_SCHULZ.bat. Consulte ID 1. O resultado contém 14 características, 8 aprovadas e 6 reprovadas. Gerar PDF sugere dist/Schulz_Calibracao/certificados.
+Não é necessário reconstruir o executável para estas correções documentais. Preserve _internal e o banco ao lado do EXE. Consulte Manual_AV04.pdf.

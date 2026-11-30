@@ -1,0 +1,8 @@
+REPOSITÓRIOS DO PROJETO SCHULZ
+
+As entregas AV01, AV02 e AV03 estão publicadas em seus respectivos repositórios. Os arquivos da AV04 estão publicados no repositório específico projeto-schulz-entrega-04.
+
+AV01 — Engenharia de Requisitos: https://github.com/Vinicius-Souza-1/Engenharia-Requisitos-Schulz
+AV02 — Banco de Dados: https://github.com/Vinicius-Souza-1/projeto-schulz-entrega-02
+AV03 — MVP com Python e SQLite: https://github.com/Vinicius-Souza-1/projeto-schulz-entrega-03
+AV04 — MVP final: https://github.com/Vinicius-Souza-1/projeto-schulz-entrega-04
