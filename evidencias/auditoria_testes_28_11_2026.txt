@@ -1,0 +1,21 @@
+Execução em Linux, 28/11/2026. Não representa execução do EXE Windows.
+
+test_higiene (__main__.Testes.test_higiene) ... ok
+test_importacao (__main__.Testes.test_importacao) ... ok
+test_invalidos (__main__.Testes.test_invalidos) ... ok
+test_limites (__main__.Testes.test_limites) ... ok
+test_mmc (__main__.Testes.test_mmc) ... ok
+test_modelo_vazio (__main__.Testes.test_modelo_vazio) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.167s
+
+OK
+
+test_heranca_e_limites_assinados (__main__.Integracao.test_heranca_e_limites_assinados) ... ok
+test_persistencia_join_e_rollback (__main__.Integracao.test_persistencia_join_e_rollback) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.020s
+
+OK

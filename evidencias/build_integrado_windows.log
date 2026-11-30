@@ -1,0 +1,93 @@
+261 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.10
+261 INFO: Python: 3.14.7
+286 INFO: Platform: Windows-11-10.0.26300-SP0
+287 INFO: Python environment: C:\Users\vinic\OneDrive\Área de Trabalho\Documentos Vinicius\ADS - SENAI\2ª fase\Projeto_Aplicado_1\Desafio 04\Entrega_04_Schulz\venv
+289 INFO: wrote C:\Users\vinic\AppData\Local\SchulzBuild\28943_4507\Schulz_Calibracao.spec
+305 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - '
+ 'SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz',
+ 'C:\\Users\\vinic\\AppData\\Local\\Python\\pythoncore-3.14-64\\python314.zip',
+ 'C:\\Users\\vinic\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs',
+ 'C:\\Users\\vinic\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib',
+ 'C:\\Users\\vinic\\AppData\\Local\\Python\\pythoncore-3.14-64',
+ 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - '
+ 'SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv',
+ 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - '
+ 'SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio '
+ '04\\Entrega_04_Schulz\\venv\\Lib\\site-packages',
+ 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - '
+ 'SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz']
+799 INFO: checking Analysis
+799 INFO: Building Analysis because Analysis-00.toc is non existent
+799 INFO: Looking for Python shared library...
+799 INFO: Using Python shared library: C:\Users\vinic\AppData\Local\Python\pythoncore-3.14-64\python314.dll
+799 INFO: Running Analysis Analysis-00.toc
+799 INFO: Target bytecode optimization level: 0
+799 INFO: Initializing module dependency graph...
+801 INFO: Initializing module graph hook caches...
+818 INFO: Analyzing modules for base_library.zip ...
+2807 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+3528 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5473 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5491 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5645 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7626 INFO: Caching module dependency graph...
+7658 INFO: Analyzing C:\Users\vinic\OneDrive\Área de Trabalho\Documentos Vinicius\ADS - SENAI\2ª fase\Projeto_Aplicado_1\Desafio 04\Entrega_04_Schulz\07_gerador_certificado.py
+7708 INFO: Processing standard module hook 'hook-sqlite3.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+8341 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+8373 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+8794 INFO: Processing standard module hook 'hook-reportlab.lib.utils.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+8852 INFO: Processing standard module hook 'hook-PIL.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+9019 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+9918 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+10361 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+10416 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+10424 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+10535 INFO: Processing standard module hook 'hook-reportlab.pdfbase._fontdata.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+11555 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+12490 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+13965 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+15955 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+16060 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+16064 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+16599 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+16710 INFO: Processing module hooks (post-graph stage)...
+17174 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+17431 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+17437 INFO: Performing binary vs. data reclassification (1 entries)
+17438 INFO: Looking for ctypes DLLs
+17458 INFO: Analyzing run-time hooks ...
+17460 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+17464 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+17465 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+17468 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\vinic\\OneDrive\\Área de Trabalho\\Documentos Vinicius\\ADS - SENAI\\2ª fase\\Projeto_Aplicado_1\\Desafio 04\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+17477 INFO: Creating base_library.zip...
+17498 INFO: Looking for dynamic libraries
+18214 INFO: Extra DLL search directories (AddDllDirectory): []
+18214 INFO: Extra DLL search directories (PATH): []
+18568 INFO: Warnings written to C:\Users\vinic\AppData\Local\SchulzBuild\28943_4507\build\Schulz_Calibracao\warn-Schulz_Calibracao.txt
+18612 INFO: Graph cross-reference written to C:\Users\vinic\AppData\Local\SchulzBuild\28943_4507\build\Schulz_Calibracao\xref-Schulz_Calibracao.html
+18651 INFO: checking PYZ
+18652 INFO: Building PYZ because PYZ-00.toc is non existent
+18652 INFO: Building PYZ (ZlibArchive) C:\Users\vinic\AppData\Local\SchulzBuild\28943_4507\build\Schulz_Calibracao\PYZ-00.pyz
+19006 INFO: Building PYZ (ZlibArchive) C:\Users\vinic\AppData\Local\SchulzBuild\28943_4507\build\Schulz_Calibracao\PYZ-00.pyz completed successfully.
+19023 INFO: checking PKG
+19023 INFO: Building PKG because PKG-00.toc is non existent
+19023 INFO: Building PKG (CArchive) Schulz_Calibracao.pkg
+19077 INFO: Building PKG (CArchive) Schulz_Calibracao.pkg completed successfully.
+19079 INFO: Bootloader C:\Users\vinic\OneDrive\Área de Trabalho\Documentos Vinicius\ADS - SENAI\2ª fase\Projeto_Aplicado_1\Desafio 04\Entrega_04_Schulz\venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+19079 INFO: checking EXE
+19079 INFO: Building EXE because EXE-00.toc is non existent
+19079 INFO: Building EXE from EXE-00.toc
+19080 INFO: Copying bootloader EXE to C:\Users\vinic\AppData\Local\SchulzBuild\28943_4507\build\Schulz_Calibracao\Schulz_Calibracao.exe
+19336 INFO: Copying icon to EXE
+19471 INFO: Copying 0 resources to EXE
+19471 INFO: Embedding manifest in EXE
+19592 INFO: Appending PKG archive to EXE
+19753 INFO: Fixing EXE headers
+20402 INFO: Building EXE from EXE-00.toc completed successfully.
+20406 INFO: checking COLLECT
+20406 INFO: Building COLLECT because COLLECT-00.toc is non existent
+20407 INFO: Building COLLECT COLLECT-00.toc
+20750 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+20754 INFO: Build complete! The results are available in: C:\Users\vinic\AppData\Local\SchulzBuild\28943_4507\dist

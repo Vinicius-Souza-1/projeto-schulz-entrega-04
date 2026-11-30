@@ -1,0 +1,11 @@
+test_higiene (__main__.Testes.test_higiene) ... ok
+test_importacao (__main__.Testes.test_importacao) ... ok
+test_invalidos (__main__.Testes.test_invalidos) ... ok
+test_limites (__main__.Testes.test_limites) ... ok
+test_mmc (__main__.Testes.test_mmc) ... ok
+test_modelo_vazio (__main__.Testes.test_modelo_vazio) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.112s
+
+OK

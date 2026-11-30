@@ -1,0 +1,89 @@
+362 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.10
+363 INFO: Python: 3.14.7
+401 INFO: Platform: Windows-11-10.0.26300-SP0
+401 INFO: Python environment: C:\Users\vinic\Downloads\Entrega_04_Schulz_Completa_Atualizada\Entrega_04_Schulz\venv
+402 INFO: wrote C:\Users\vinic\AppData\Local\SchulzBuild\8784_19816\Schulz_Calibracao.spec
+419 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz',
+ 'C:\\Users\\vinic\\AppData\\Local\\Python\\pythoncore-3.14-64\\python314.zip',
+ 'C:\\Users\\vinic\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs',
+ 'C:\\Users\\vinic\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib',
+ 'C:\\Users\\vinic\\AppData\\Local\\Python\\pythoncore-3.14-64',
+ 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv',
+ 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages',
+ 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz']
+969 INFO: Appending 'datas' from .spec
+970 INFO: checking Analysis
+970 INFO: Building Analysis because Analysis-00.toc is non existent
+970 INFO: Looking for Python shared library...
+970 INFO: Using Python shared library: C:\Users\vinic\AppData\Local\Python\pythoncore-3.14-64\python314.dll
+970 INFO: Running Analysis Analysis-00.toc
+970 INFO: Target bytecode optimization level: 0
+970 INFO: Initializing module dependency graph...
+972 INFO: Initializing module graph hook caches...
+990 INFO: Analyzing modules for base_library.zip ...
+2444 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4040 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6072 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6097 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6665 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+14042 INFO: Caching module dependency graph...
+14165 INFO: Analyzing C:\Users\vinic\Downloads\Entrega_04_Schulz_Completa_Atualizada\Entrega_04_Schulz\07_gerador_certificado.py
+14358 INFO: Processing standard module hook 'hook-sqlite3.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+15690 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+15783 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+17008 INFO: Processing standard module hook 'hook-reportlab.lib.utils.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+17185 INFO: Processing standard module hook 'hook-PIL.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+17742 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+20027 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21370 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21565 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21592 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21997 INFO: Processing standard module hook 'hook-reportlab.pdfbase._fontdata.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+24320 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+27254 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+31832 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+38056 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+38339 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+38344 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+39792 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+40315 INFO: Processing module hooks (post-graph stage)...
+42282 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+43308 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+43335 INFO: Performing binary vs. data reclassification (4 entries)
+43344 INFO: Looking for ctypes DLLs
+43434 INFO: Analyzing run-time hooks ...
+43440 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+43451 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+43456 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+43464 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\vinic\\Downloads\\Entrega_04_Schulz_Completa_Atualizada\\Entrega_04_Schulz\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+43493 INFO: Creating base_library.zip...
+43556 INFO: Looking for dynamic libraries
+45074 INFO: Extra DLL search directories (AddDllDirectory): []
+45074 INFO: Extra DLL search directories (PATH): []
+46488 INFO: Warnings written to C:\Users\vinic\AppData\Local\SchulzBuild\8784_19816\build\Schulz_Calibracao\warn-Schulz_Calibracao.txt
+46622 INFO: Graph cross-reference written to C:\Users\vinic\AppData\Local\SchulzBuild\8784_19816\build\Schulz_Calibracao\xref-Schulz_Calibracao.html
+46709 INFO: checking PYZ
+46710 INFO: Building PYZ because PYZ-00.toc is non existent
+46710 INFO: Building PYZ (ZlibArchive) C:\Users\vinic\AppData\Local\SchulzBuild\8784_19816\build\Schulz_Calibracao\PYZ-00.pyz
+47851 INFO: Building PYZ (ZlibArchive) C:\Users\vinic\AppData\Local\SchulzBuild\8784_19816\build\Schulz_Calibracao\PYZ-00.pyz completed successfully.
+47904 INFO: checking PKG
+47905 INFO: Building PKG because PKG-00.toc is non existent
+47905 INFO: Building PKG (CArchive) Schulz_Calibracao.pkg
+48014 INFO: Building PKG (CArchive) Schulz_Calibracao.pkg completed successfully.
+48018 INFO: Bootloader C:\Users\vinic\Downloads\Entrega_04_Schulz_Completa_Atualizada\Entrega_04_Schulz\venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+48018 INFO: checking EXE
+48019 INFO: Building EXE because EXE-00.toc is non existent
+48019 INFO: Building EXE from EXE-00.toc
+48019 INFO: Copying bootloader EXE to C:\Users\vinic\AppData\Local\SchulzBuild\8784_19816\build\Schulz_Calibracao\Schulz_Calibracao.exe
+48336 INFO: Copying icon to EXE
+48493 INFO: Copying 0 resources to EXE
+48493 INFO: Embedding manifest in EXE
+48628 INFO: Appending PKG archive to EXE
+48817 INFO: Fixing EXE headers
+49631 INFO: Building EXE from EXE-00.toc completed successfully.
+49637 INFO: checking COLLECT
+49638 INFO: Building COLLECT because COLLECT-00.toc is non existent
+49639 INFO: Building COLLECT COLLECT-00.toc
+50229 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+50234 INFO: Build complete! The results are available in: C:\Users\vinic\AppData\Local\SchulzBuild\8784_19816\dist
