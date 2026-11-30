@@ -1,8 +1,0 @@
-PENDÊNCIAS REAIS - 29/11/2026
-1. Confirmar a regra metrológica industrial, incluindo o significado de Soma algébrica, o tratamento de incerteza e a origem dos dados de padrão/procedimento.
-2. Conciliar as datas de origem e identificar signatário apenas com fonte verificada.
-
-PUBLICAÇÃO CONCLUÍDA
-As entregas AV01, AV02 e AV03 estão publicadas em seus respectivos repositórios. Os arquivos da AV04 estão publicados no repositório específico projeto-schulz-entrega-04.
-O programa foi utilizado no Windows do autor e gerou o PDF atualizado. Não foi comprovada execução isolada sem Python; o roteiro não exige um segundo computador.
-Diagrama, manual ilustrado, plano de testes e instruções foram corrigidos nesta revisão. As pendências técnicas dos itens 1 e 2 permanecem registradas.
